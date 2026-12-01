@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Messages - Website</title>
+    <link rel="icon" type="image/png" href="Icons/messages.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="parent">
+ 
+    <header class="top">
+        <div class="header-left">
+            <span class="app-brand-name">Messages</span>
+        </div>
+        <div class="header-right">
+            
+            <span id="liveClock" class="live-clock">Loading time...</span>
+            
+            <button type="button" id="themeToggle" class="theme-toggle">Dark mode</button>
+            <div class="profile-avatar" aria-label="Your profile">K</div>
+        </div>
+    </header>
+ 
+    <nav class="navigation">
+        <div class="nav-logo">
+            <a href="#" id="menuToggle" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false">
+                <img src="Icons/hamburger.png" alt="" class="sidebar-logo">
+            </a>
+        </div>
+                <ul id="navLinks">
+            <li><a class="cbrowse" href="index.html">Browse</a></li>
+            <li><a class="cmarketplace" href="marketplace.html">Marketplace</a></li>
+            <li><a class="cprojects" href="interested.html">Saved</a></li>
+            <li><a class="cmessages" href="messages.html" aria-current="page">Messages</a></li>
+            <li><a class="csubmit" href="submit-project.html">Submit Project</a></li>
+            <li class="nav-group">
+                <details class="nav-resources">
+                    <summary>Help &amp; Resources</summary>
+                    <ul>
+                        <li><a class="ctutorial" href="tutorial.html">Tutorial</a></li>
+                        <li><a class="csupport" href="support.html">Support</a></li>
+                    </ul>
+                </details>
+            </li>
+            <li><a class="csettings" href="settings.html">Settings</a></li>
+        </ul>
+    </nav>
+ 
+    <main class="div3 messages-page">
+        <div class="dashboard-grid">
+            
+            <div class="messages-intro">
+                <h2>Conversations</h2>
+                <p>Your conversations show up below.</p>
+            </div>
+
+            
+            <input type="text" id="messageSearch" class="message-search"
+                   placeholder="Search conversations..." aria-label="Search conversations">
+
+            <div class="chat-container">
+                <div class="chat-row">
+                    <div class="profile-avatar1">R</div>
+                    <div class="chat-details">
+                        <span class="chat-name">Business Owner 1</span>
+                        <p class="chat-preview">Hey! I'm interested in this project</p>
+                    </div>
+                </div>
+                <div class="chat-row">
+                    <div class="profile-avatar2">J</div>
+                    <div class="chat-details">
+                        <span class="chat-name">Business Owner 2</span>
+                        <p class="chat-preview">Is this still available?</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+ 
+</div>
+<script src="script.js"></script>
+</body>
+</html>
